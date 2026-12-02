@@ -4,7 +4,7 @@ I follow 25 of the best-known developers on GitHub. This repo is my notes on **w
 
 > I am not copying anyone's code. I read their repos, write down the lesson, and build my own version from scratch.
 
-- [`IDEAS.md`](IDEAS.md): 10 original project ideas I made by combining what I learned
+- [`IDEAS.md`](IDEAS.md): 11 original project ideas I made by combining what I learned
 - [`tinychat/`](tinychat): the first idea, built: a small, secure-by-default chat server in pure Python
 - [`STUDY_PLAN.md`](STUDY_PLAN.md): the 12-week order in which I'm reading these repos
 
@@ -61,9 +61,24 @@ Stars are rounded, checked December 2026. Some people's most famous work lives i
 
 ---
 
+## More great repos from across GitHub
+
+Not from the 25 people I follow, but among the most useful repos on GitHub for my goals. All are in my [Stars list](https://github.com/stars/urstrulyrammukesh/lists/learning-from-the-greats).
+
+| Repo | Why it matters to me |
+|---|---|
+| [build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | Guides to build your own Git, database, shell, server. I used it to build [tinygit](https://github.com/urstrulyrammukesh/tinygit). |
+| [system-design-primer](https://github.com/donnemartin/system-design-primer) | The standard free guide for system design interviews |
+| [ossu/computer-science](https://github.com/ossu/computer-science) | A full free CS degree from free courses, to fill gaps |
+| [OWASP CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) | Official short guides to secure logins, passwords, APIs |
+| [the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | Linux, networking and security commands and tools |
+| [SecLists](https://github.com/danielmiessler/SecLists) | Wordlists used in authorised security testing and CTFs |
+| [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) | Clean Python versions of almost every algorithm |
+| [public-apis](https://github.com/public-apis/public-apis) | Free APIs: a source of ideas for new projects |
+
 ## Can I make my own idea from all of this?
 
-Yes. Every good project is a mix of ideas that already exist. The trick is to combine **a lesson** (small readable code, secure defaults, a good CLI) with **a problem I actually have**. See [`IDEAS.md`](IDEAS.md) for ten of them. The first one, [`tinychat`](tinychat), is already built.
+Yes. Every good project is a mix of ideas that already exist. The trick is to combine **a lesson** (small readable code, secure defaults, a good CLI) with **a problem I actually have**. See [`IDEAS.md`](IDEAS.md) for eleven of them. The first one, [`tinychat`](tinychat), is already built.
 
 ## Author
 
